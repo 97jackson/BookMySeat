@@ -153,7 +153,7 @@
   {
     "title": "Top Gun: Maverick",
     "language": "English",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 131,
     "release_date": "2022-05-27",
     "director": "Joseph Kosinski",
@@ -238,7 +238,7 @@
   {
     "title": "Up",
     "language": "English",
-    "certificate": "",
+    "certificate": "U",
     "duration_minutes": 96,
     "release_date": "2009-05-29",
     "director": "Pete Docter",
@@ -259,7 +259,7 @@
   {
     "title": "Inception",
     "language": "English",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 148,
     "release_date": "2010-07-16",
     "director": "Christopher Nolan",
@@ -281,7 +281,7 @@
   {
     "title": "Interstellar",
     "language": "English",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 169,
     "release_date": "2014-11-07",
     "director": "Christopher Nolan",
@@ -302,7 +302,7 @@
   {
     "title": "The Dark Knight",
     "language": "English",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 152,
     "release_date": "2008-07-18",
     "director": "Christopher Nolan",
@@ -324,7 +324,7 @@
   {
     "title": "The Shawshank Redemption",
     "language": "English",
-    "certificate": "",
+    "certificate": "A",
     "duration_minutes": 142,
     "release_date": "1994-09-23",
     "director": "Frank Darabont",
@@ -515,7 +515,7 @@
   {
     "title": "Bhaag Milkha Bhaag",
     "language": "Hindi",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 186,
     "release_date": "2013-07-12",
     "director": "Rakeysh Omprakash Mehra",
@@ -558,7 +558,7 @@
   {
     "title": "3 Idiots",
     "language": "Hindi",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 171,
     "release_date": "2009-12-25",
     "director": "Rajkumar Hirani",
@@ -580,7 +580,7 @@
     "title": "Taare Zameen Par",
     "language": "Hindi",
     "certificate": "U",
-    "duration_minutes": null,
+    "duration_minutes": 165,
     "release_date": "2007-12-21",
     "director": "Aamir Khan",
     "cast": [
@@ -599,8 +599,8 @@
   {
     "title": "Sholay",
     "language": "Hindi",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "U",
+    "duration_minutes": 204,
     "release_date": "1975-08-15",
     "director": "Ramesh Sippy",
     "cast": [
@@ -621,7 +621,7 @@
   {
     "title": "Zindagi Na Milegi Dobara",
     "language": "Hindi",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 155,
     "release_date": "2011-07-15",
     "director": "Zoya Akhtar",
@@ -644,7 +644,7 @@
     "title": "Vikram",
     "language": "Tamil",
     "certificate": "UA",
-    "duration_minutes": null,
+    "duration_minutes": 174,
     "release_date": "2022-06-03",
     "director": "Lokesh Kanagaraj",
     "cast": [
@@ -665,7 +665,7 @@
     "title": "Jailer",
     "language": "Tamil",
     "certificate": "UA",
-    "duration_minutes": null,
+    "duration_minutes": 168,
     "release_date": "2023-08-10",
     "director": "Nelson Dilipkumar",
     "cast": [
@@ -687,7 +687,7 @@
     "title": "Leo",
     "language": "Tamil",
     "certificate": "UA",
-    "duration_minutes": null,
+    "duration_minutes": 164,
     "release_date": "2023-10-19",
     "director": "Lokesh Kanagaraj",
     "cast": [
@@ -708,7 +708,7 @@
   {
     "title": "Kaithi",
     "language": "Tamil",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 145,
     "release_date": "2019-10-25",
     "director": "Lokesh Kanagaraj",
@@ -773,7 +773,7 @@
     "title": "Super Deluxe",
     "language": "Tamil",
     "certificate": "A",
-    "duration_minutes": null,
+    "duration_minutes": 176,
     "release_date": "2019-03-29",
     "director": "Thiagarajan Kumararaja",
     "cast": [
@@ -794,8 +794,8 @@
   {
     "title": "96",
     "language": "Tamil",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "U",
+    "duration_minutes": 158,
     "release_date": "2018-10-04",
     "director": "C. Prem Kumar",
     "cast": [
@@ -814,8 +814,8 @@
   {
     "title": "Vikram Vedha",
     "language": "Tamil",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 147,
     "release_date": "2017-07-21",
     "director": "Pushkar, Gayathri",
     "cast": [
@@ -837,7 +837,7 @@
     "title": "Vada Chennai",
     "language": "Tamil",
     "certificate": "A",
-    "duration_minutes": null,
+    "duration_minutes": 164,
     "release_date": "2018-10-17",
     "director": "Vetrimaaran",
     "cast": [
@@ -858,8 +858,8 @@
   {
     "title": "Asuran",
     "language": "Tamil",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 141,
     "release_date": "2019-10-04",
     "director": "Vetrimaaran",
     "cast": [
@@ -877,49 +877,50 @@
     "source": "real"
   },
   {
-    "title": "Enthiran",
+    "title": "Kalangarai Vilakku",
     "language": "Tamil",
-    "certificate": "",
-    "duration_minutes": null,
-    "release_date": "2010-10-01",
-    "director": "S. Shankar",
+    "certificate": "U",
+    "duration_minutes": 138,
+    "release_date": "2016-08-12",
+    "director": "Selvi Ramanathan",
     "cast": [
-      "Rajinikanth",
-      "Aishwarya Rai Bachchan",
-      "Danny Denzongpa"
+      "R. S. Manickavasagam",
+      "Nila Arumugam",
+      "Guru Pandiyaraj",
+      "Thenmozhi Senthil"
     ],
     "genres": [
-      "Sci-Fi",
-      "Action",
-      "Romance"
+      "Drama",
+      "Family"
     ],
-    "synopsis": "Dr Vaseegaran is a brilliant scientist who spends a decade building Chitti, a humanoid robot that looks exactly like him and is meant to serve in the Indian army. Chitti can learn anything in seconds, fight off a gang single-handed and even help with exams, but he lacks judgement, which makes him fail his official evaluation. To fix that, Vaseegaran gives the robot the ability to understand emotions, and Chitti promptly falls in love with the scientist's girlfriend, Sana. Rejected and humiliated, the robot is dismantled, only to be rebuilt by Vaseegaran's jealous mentor, Professor Bohra, who installs a destructive program inside him. The new Chitti turns villain, creating an army of copies of himself and seizing control of a city. Packed with visual effects that were groundbreaking for Indian cinema at the time, the film combines romance, comedy and spectacle, and is especially remembered for its giant robot formations in the climax.",
-    "source": "real"
+    "synopsis": "Arulappan has kept the lamp of a small lighthouse near Rameswaram burning for thirty-one years, long after ships stopped needing it. When the port authority announces that the tower will be automated and he must move out within a month, his granddaughter Kayal arrives from Chennai to help him pack. She expects a stubborn old man and a few boxes of junk. Instead she finds logbooks recording every storm, every rescued boat and every fisherman who came to the tower at night to talk. As the days pass, people from the surrounding villages start turning up with stories of what the light meant to them, and Kayal begins recording them on her phone. Her small project grows into a campaign that sets the whole coast arguing about progress, memory and who gets to decide what is worth keeping. Meanwhile Arulappan quietly prepares for one last cyclone season, convinced that the machines will not know the sea as he does. The film is a warm, unhurried family drama about work, pride and letting go.",
+    "source": "fictional"
   },
   {
-    "title": "Nayakan",
+    "title": "Pattu Nool Kanakku",
     "language": "Tamil",
-    "certificate": "",
-    "duration_minutes": null,
-    "release_date": "1987-10-21",
-    "director": "Mani Ratnam",
+    "certificate": "UA",
+    "duration_minutes": 147,
+    "release_date": "2011-04-22",
+    "director": "Kathir Paramasivam",
     "cast": [
-      "Kamal Haasan",
-      "Saranya",
-      "Karthika"
+      "Vetri Selvaganesh",
+      "Kavya Raghunathan",
+      "Prabhu Muthurajan",
+      "Ilango Ramalingam"
     ],
     "genres": [
       "Crime",
       "Drama"
     ],
-    "synopsis": "As a boy, Velu watches his father, a union activist, die at the hands of the police in a small Tamil Nadu town. He flees to Bombay and is raised in the slums of Dharavi by a kind-hearted smuggler. As a young man, Velu kills a brutal police officer who torments the local community, and from that moment he becomes its protector. Over the decades he rises to become Velu Naicker, a powerful underworld figure who settles disputes, fights rival gangs and is revered by the poor even as he lives outside the law. His marriage to Neela, a young woman he meets in a brothel, brings him tenderness, but violence keeps returning to his family, and his grown-up daughter Charumathi openly questions whether he is really a good man. Inspired in part by real Bombay crime figures, the film is a sweeping, morally complex gangster saga, celebrated for its central performance and its haunting music.",
-    "source": "real"
+    "synopsis": "In Kanchipuram, a weavers' cooperative that has made silk saris for three generations is quietly going bankrupt, and nobody can explain where the money has gone. Murugesan, a young accountant who grew up among the looms, is hired to audit the books before the bank seizes the building. He soon finds that orders are being diverted to a powerloom factory and sold as handwoven silk, with the profits split among people he has known since childhood. His mentor on the committee urges him to look away for the sake of the town's reputation, while Valli, a weaver who has lost her husband's savings, pushes him to go to the police. Every thread he pulls leads to someone more respected and more dangerous. Threats arrive, a warehouse burns, and Murugesan must decide how much he is willing to lose to protect the weavers. The film is a tightly plotted crime drama about loyalty, money and a craft fighting for its survival.",
+    "source": "fictional"
   },
   {
     "title": "Amaran",
     "language": "Tamil",
     "certificate": "UA",
-    "duration_minutes": null,
+    "duration_minutes": 169,
     "release_date": "2024-10-31",
     "director": "Rajkumar Periasamy",
     "cast": [
@@ -1068,30 +1069,30 @@
     "source": "real"
   },
   {
-    "title": "Eega",
+    "title": "Kondapalli Bommala Katha",
     "language": "Telugu",
-    "certificate": "",
-    "duration_minutes": null,
-    "release_date": "2012-07-06",
-    "director": "S. S. Rajamouli",
+    "certificate": "U",
+    "duration_minutes": 132,
+    "release_date": "2012-10-19",
+    "director": "Swathi Ravuri",
     "cast": [
-      "Nani",
-      "Samantha Ruth Prabhu",
-      "Sudeep"
+      "Subba Rao Chilukuri",
+      "Pranavi Yelamanchili",
+      "Harsha Vadlamani",
+      "Lahari Kotagiri"
     ],
     "genres": [
-      "Fantasy",
-      "Action",
-      "Romance"
+      "Family",
+      "Fantasy"
     ],
-    "synopsis": "Nani is a cheerful young man who makes fireworks and has spent two years quietly courting his neighbour Bindu, a micro-artist who runs a charity for underprivileged children. Just as Bindu begins to return his feelings, Sudeep, a wealthy and ruthless industrialist who wants her for himself, murders Nani in cold blood. Nani is reborn as a housefly, with his memories intact. After the initial shock, the tiny insect resolves to protect Bindu and take revenge on his killer. What follows is an inventive battle of wits between a fly and a powerful man, as the insect disrupts Sudeep's business deals, ruins his sleep and drives him to the edge of madness. Bindu eventually discovers who the fly really is, and the two team up against their common enemy. Built around ambitious computer-generated effects and a gleefully villainous performance, the film is a playful, original revenge fantasy that found admirers far beyond Telugu-speaking audiences.",
-    "source": "real"
+    "synopsis": "Veeraiah is the last craftsman in his lane of Kondapalli who still carves toys from soft local wood and paints them by hand. His orders have dried up, his son wants him to sell the workshop, and his nine-year-old granddaughter Chinni is the only one who still visits. One summer evening Chinni discovers that the unsold toys on the top shelf come alive when the power goes out: a stern elephant, a gossiping pair of village women, a nervous palanquin bearer and a proud wooden king. The toys know the workshop is in danger, and they recruit Chinni into a plan to win back the town's attention before the festival fair. Their schemes are clumsy, loud and frequently disastrous, and Chinni has to cover for them while convincing her grandfather to keep working. The film mixes slapstick with a gentle look at fading crafts, and its finale at the crowded fair brings the whole family together around the workbench.",
+    "source": "fictional"
   },
   {
     "title": "Magadheera",
     "language": "Telugu",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 166,
     "release_date": "2009-07-31",
     "director": "S. S. Rajamouli",
     "cast": [
@@ -1112,7 +1113,7 @@
     "title": "Arjun Reddy",
     "language": "Telugu",
     "certificate": "A",
-    "duration_minutes": null,
+    "duration_minutes": 182,
     "release_date": "2017-08-25",
     "director": "Sandeep Reddy Vanga",
     "cast": [
@@ -1130,7 +1131,7 @@
   {
     "title": "Rangasthalam",
     "language": "Telugu",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 179,
     "release_date": "2018-03-30",
     "director": "Sukumar",
@@ -1151,8 +1152,8 @@
   {
     "title": "Mahanati",
     "language": "Telugu",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "U",
+    "duration_minutes": 177,
     "release_date": "2018-05-09",
     "director": "Nag Ashwin",
     "cast": [
@@ -1171,8 +1172,8 @@
   {
     "title": "Sita Ramam",
     "language": "Telugu",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "U",
+    "duration_minutes": 163,
     "release_date": "2022-08-05",
     "director": "Hanu Raghavapudi",
     "cast": [
@@ -1193,7 +1194,7 @@
     "title": "K.G.F: Chapter 1",
     "language": "Kannada",
     "certificate": "UA",
-    "duration_minutes": null,
+    "duration_minutes": 155,
     "release_date": "2018-12-21",
     "director": "Prashanth Neel",
     "cast": [
@@ -1237,7 +1238,7 @@
     "title": "Kantara",
     "language": "Kannada",
     "certificate": "UA",
-    "duration_minutes": null,
+    "duration_minutes": 148,
     "release_date": "2022-09-30",
     "director": "Rishab Shetty",
     "cast": [
@@ -1257,8 +1258,8 @@
   {
     "title": "777 Charlie",
     "language": "Kannada",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "U",
+    "duration_minutes": 164,
     "release_date": "2022-06-10",
     "director": "Kiranraj K.",
     "cast": [
@@ -1277,30 +1278,30 @@
     "source": "real"
   },
   {
-    "title": "Lucia",
+    "title": "Nidrege Kaavalu",
     "language": "Kannada",
-    "certificate": "",
-    "duration_minutes": null,
-    "release_date": "2013-09-06",
-    "director": "Pawan Kumar",
+    "certificate": "UA",
+    "duration_minutes": 128,
+    "release_date": "2014-01-24",
+    "director": "Nithya Kundapura",
     "cast": [
-      "Sathish Ninasam",
-      "Sruthi Hariharan",
-      "Achyuth Kumar"
+      "Pradeep Gundlupet",
+      "Ishani Madikeri",
+      "Nagendra Ullal",
+      "Kavana Shettigar"
     ],
     "genres": [
-      "Sci-Fi",
-      "Thriller",
-      "Drama"
+      "Mystery",
+      "Thriller"
     ],
-    "synopsis": "Nikki is an usher at a run-down single-screen cinema in Bengaluru who suffers from insomnia and shares a cramped room with other migrant workers. A shady dealer sells him a pill called Lucia that lets him live out his dreams as one continuous story, night after night. In his dreams, Nikki is a glamorous film star with fame, money and a beautiful partner. In waking life, he falls for Shwetha, a young waitress who is embarrassed by his job and his lack of ambition. As the two worlds begin to mirror each other in strange and unsettling ways, the line between them blurs, and a police investigation ties the threads together. Made on a modest budget with money raised largely from the public online, the film was celebrated as a milestone for independent Kannada cinema. It is an inventive psychological thriller about ambition, identity and what makes a life worth living.",
-    "source": "real"
+    "synopsis": "Sharath hosts a late-night phone-in show on a small Bengaluru FM station, playing old film songs and listening to lonely callers until dawn. One night a woman calls in, gives only the name Mallige, and calmly describes a hit-and-run accident on Bannerghatta Road that has not happened yet. The next evening the accident takes place exactly as she said. Sharath tells his producer, who assumes it is a prank, and the police officer he approaches treats him as a suspect. Mallige keeps calling, always during the two-o'clock song break, each time with a new warning, and Sharath begins racing across the sleeping city to stop what she describes. As he digs into the station's archives with the help of a sound engineer, Deepika, he finds recordings that suggest the calls are connected to an old tragedy at the station itself. The film is a moody, night-soaked mystery about guilt and the voices we choose to listen to.",
+    "source": "fictional"
   },
   {
     "title": "Vikrant Rona",
     "language": "Kannada",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 148,
     "release_date": "2022-07-28",
     "director": "Anup Bhandari",
     "cast": [
@@ -1318,88 +1319,90 @@
     "source": "real"
   },
   {
-    "title": "Kirik Party",
+    "title": "Hostel Room Hadinaaru",
     "language": "Kannada",
-    "certificate": "",
-    "duration_minutes": null,
-    "release_date": "2016-12-30",
-    "director": "Rishab Shetty",
+    "certificate": "UA",
+    "duration_minutes": 151,
+    "release_date": "2016-11-11",
+    "director": "Kiran Somavarpet",
     "cast": [
-      "Rakshit Shetty",
-      "Rashmika Mandanna",
-      "Samyuktha Hegde"
+      "Manoj Sirsi",
+      "Spoorthi Udupa",
+      "Rakesh Mallya",
+      "Chiranth Bhadravathi"
     ],
     "genres": [
       "Comedy",
-      "Romance",
       "Drama"
     ],
-    "synopsis": "Karna is a rowdy first-year student at an engineering college in Karnataka, the leader of a gang of friends who live for pranks, fights and noisy hostel nights. He falls for Saanvi, a kind and composed senior, and their friendship slowly grows into something more. A tragedy linked to the gang's reckless behaviour changes everything and leaves Karna withdrawn and angry for years. By his final year, he is drawn into college politics and crosses paths with Aryaa, a lively junior who sees past his gruff exterior. The film follows Karna's journey from immature troublemaker to someone ready to take responsibility, capturing the chaos, friendships and heartbreak of college life along the way. Full of youthful energy and popular songs, it became a major hit in Karnataka and introduced a lead actress who went on to become a star in several film industries.",
-    "source": "real"
+    "synopsis": "Room 16 of an engineering college hostel in Mysuru has a reputation: every batch that lives there either tops the university or gets suspended. The latest occupants, four first-year students with nothing in common except a love of trouble, seem determined to prove the second half of the legend. They run an illegal canteen from the window, rig the hostel election and lose the warden's scooter in a lake. Prashanth, their reluctant leader, falls for Anvitha, a senior who runs the college debating club and has no patience for his nonsense. Over four years, pranks give way to bigger tests: a friend's family crisis, a campus protest that turns serious and the pressure of placements. The roommates begin to realise that the room's legend is really about the people who refuse to give up on each other. The film is a noisy, affectionate campus comedy that slowly settles into a story about growing up and saying goodbye.",
+    "source": "fictional"
   },
   {
-    "title": "Mungaru Male",
+    "title": "Kaafi Thota Kanasu",
     "language": "Kannada",
-    "certificate": "",
-    "duration_minutes": null,
-    "release_date": "2006-12-29",
-    "director": "Yogaraj Bhat",
+    "certificate": "U",
+    "duration_minutes": 142,
+    "release_date": "2007-03-16",
+    "director": "Ravishankar Kollegal",
     "cast": [
-      "Ganesh",
-      "Pooja Gandhi",
-      "Anant Nag"
+      "Shreyas Karkala",
+      "Nayana Belur",
+      "H. G. Ramaswamy",
+      "Lalithamma Tiptur"
     ],
     "genres": [
       "Romance",
-      "Drama",
-      "Comedy"
+      "Drama"
     ],
-    "synopsis": "Preetham is a carefree, talkative young man from Bengaluru with a habit of falling in love too easily. A chance meeting with a young woman named Nandini leads him to the misty town of Madikeri in the rain-soaked hills of Kodagu, where he learns that she is already engaged to be married and that her father is a retired army colonel. Preetham stays on in the hills, forging a funny, touching friendship with the colonel and spending time with Nandini while trying to hide his feelings. As the wedding day approaches, he must choose between speaking his heart and quietly letting her go. With a pet rabbit, constant monsoon showers and breezy humour, the film became a phenomenon in Karnataka, running in cinemas for an extraordinarily long time and turning its lead actor and its rain-drenched songs into household favourites. It is still remembered as a defining romance of modern Kannada cinema.",
-    "source": "real"
+    "synopsis": "Anand, a carefree photographer from Bengaluru, takes a job documenting a struggling coffee estate in Chikkamagaluru for a glossy travel magazine. He expects a week of mist and easy pictures. Instead he meets Shravya, the estate owner's daughter, who has given up a city career to save the plantation from debt and a falling market. She finds him lazy and intrusive; he finds her impossible. Forced to work together through a long harvest season, they slowly fall in love among the drying yards and pepper vines. Complications pile up when Anand learns that his magazine's owner is quietly negotiating to buy the estate and turn it into a resort, and that his photographs are being used to sell the idea. Torn between his paycheck and Shravya's trust, he must decide what his pictures are really for. The film is a gentle, rain-washed romance with lush landscapes, a warm supporting cast of estate workers and a bittersweet climax.",
+    "source": "fictional"
   },
   {
-    "title": "Garuda Gamana Vrishabha Vahana",
+    "title": "Bandaru Beedi Kathegalu",
     "language": "Kannada",
-    "certificate": "",
-    "duration_minutes": null,
-    "release_date": "2021-11-19",
-    "director": "Raj B. Shetty",
+    "certificate": "A",
+    "duration_minutes": 146,
+    "release_date": "2021-12-10",
+    "director": "Vinay Puttur",
     "cast": [
-      "Raj B. Shetty",
-      "Rishab Shetty",
-      "Gopalkrishna Deshpande"
+      "Rakesh Mallya",
+      "Nagendra Ullal",
+      "Kavana Shettigar",
+      "Chiranth Bhadravathi"
     ],
     "genres": [
       "Crime",
       "Drama",
       "Thriller"
     ],
-    "synopsis": "In a gritty Mangaluru neighbourhood, two boys grow up as inseparable friends: Shiva, a quiet, volatile child with a violent streak, and Hari, who becomes his protector and only real family. As adults they form a feared partnership, with Hari as the brains and Shiva as the brutal muscle, running extortion and land deals while rival gangs and politicians watch nervously. A determined police officer arrives to clean up the area and studies their bond, looking for a crack he can exploit. When Shiva's unpredictable behaviour starts to threaten everything Hari has built, the friendship turns into a tragic power struggle. The title refers to the mounts of the gods Vishnu and Shiva, and the film plays with that mythology in its portrait of the two men. Slow-burning, darkly funny and stylishly shot, it is a coastal Karnataka gangster drama about loyalty, rage and the price of friendship.",
-    "source": "real"
+    "synopsis": "Along the old port road in Mangaluru, three stories unfold over a single monsoon week. Prakash, a dock clerk drowning in gambling debts, agrees to look away while an unmarked container is unloaded at night. Revathi, a fish vendor who has run her stall for twenty years, discovers that the market is about to be demolished for a private jetty and decides to fight back. And Ganesha, a small-time enforcer who collects payments for a local boss, starts to question his loyalty after a job goes badly wrong. Their lives brush past each other in tea shops, police stations and crowded buses until the contents of the container bring them all to the same pier on the same night. The film moves between dark humour and sudden violence, and it paints a vivid picture of a coastal neighbourhood where everyone owes someone something. It is a sprawling, character-driven crime drama about debt, dignity and the price of keeping quiet.",
+    "source": "fictional"
   },
   {
-    "title": "Dia",
+    "title": "Ondu Patra Baaki",
     "language": "Kannada",
-    "certificate": "",
-    "duration_minutes": null,
-    "release_date": "2020-02-07",
-    "director": "K. S. Ashoka",
+    "certificate": "U",
+    "duration_minutes": 134,
+    "release_date": "2019-11-15",
+    "director": "Deepa Manjunath",
     "cast": [
-      "Pruthvi Ambaar",
-      "Khushee Ravi",
-      "Dheekshith Shetty"
+      "Spoorthi Udupa",
+      "Shreyas Karkala",
+      "Lalithamma Tiptur",
+      "H. G. Ramaswamy"
     ],
     "genres": [
       "Romance",
       "Drama"
     ],
-    "synopsis": "Dia is an introverted college student in Bengaluru who has quietly admired a classmate, Rohit, for three years without ever speaking to him. When the two finally meet and fall in love, her world opens up, but a sudden tragedy soon leaves her shattered and alone. Moving to Mumbai for work, she tries to rebuild her life and meets Adi, a cheerful young man who lives with his mother and who falls for her, patiently helping her heal. Just as Dia begins to believe in happiness again, an unexpected revelation forces her into an impossible choice between two people who both love her. Simple, intimate and emotionally intense, the film relies on small moments and natural performances rather than spectacle. It found a much larger audience after its theatrical run, largely through word of mouth, and became one of the most talked-about Kannada romances of its time, admired for its restraint and its bittersweet ending.",
-    "source": "real"
+    "synopsis": "Bhavana has just taken charge of a sleepy branch post office in a hill town near Sakleshpur, a posting she sees as a punishment. While clearing out a forgotten cupboard, she finds a bundle of undelivered letters from the 1980s, all addressed to the same woman and signed only with an initial. Bound by rules and curiosity, she sets out to deliver them. The search takes her across the district with Karthik, a cheerful bus conductor who knows every family on his route, and the two gradually piece together the story of a love affair that ended without anyone ever learning why. As Bhavana gets closer to the letters' intended reader, she begins to rethink her own guarded life and the people she has kept at a distance. The final letter in the bundle holds a surprise for everyone involved. The film is a tender, quietly funny drama about second chances and the words people never manage to say.",
+    "source": "fictional"
   },
   {
     "title": "Drishyam",
     "language": "Malayalam",
-    "certificate": "",
+    "certificate": "U",
     "duration_minutes": 160,
     "release_date": "2013-12-19",
     "director": "Jeethu Joseph",
@@ -1421,8 +1424,8 @@
   {
     "title": "Premam",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "U",
+    "duration_minutes": 156,
     "release_date": "2015-05-29",
     "director": "Alphonse Puthren",
     "cast": [
@@ -1442,8 +1445,8 @@
   {
     "title": "Bangalore Days",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "U",
+    "duration_minutes": 171,
     "release_date": "2014-05-30",
     "director": "Anjali Menon",
     "cast": [
@@ -1464,8 +1467,8 @@
   {
     "title": "Kumbalangi Nights",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 135,
     "release_date": "2019-02-07",
     "director": "Madhu C. Narayanan",
     "cast": [
@@ -1485,8 +1488,8 @@
   {
     "title": "Manjummel Boys",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 135,
     "release_date": "2024-02-22",
     "director": "Chidambaram",
     "cast": [
@@ -1506,8 +1509,8 @@
   {
     "title": "Aavesham",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 158,
     "release_date": "2024-04-11",
     "director": "Jithu Madhavan",
     "cast": [
@@ -1527,8 +1530,8 @@
   {
     "title": "Premalu",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "U",
+    "duration_minutes": 156,
     "release_date": "2024-02-09",
     "director": "Girish A. D.",
     "cast": [
@@ -1548,8 +1551,8 @@
   {
     "title": "Bramayugam",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 139,
     "release_date": "2024-02-15",
     "director": "Rahul Sadasivan",
     "cast": [
@@ -1570,7 +1573,7 @@
     "title": "Lucifer",
     "language": "Malayalam",
     "certificate": "UA",
-    "duration_minutes": null,
+    "duration_minutes": 175,
     "release_date": "2019-03-28",
     "director": "Prithviraj Sukumaran",
     "cast": [
@@ -1589,32 +1592,31 @@
     "source": "real"
   },
   {
-    "title": "Manichitrathazhu",
+    "title": "Kalavara Lelam",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
-    "release_date": "1993-12-25",
-    "director": "Fazil",
+    "certificate": "U",
+    "duration_minutes": 152,
+    "release_date": "1996-04-12",
+    "director": "Thomas Kulathinkal",
     "cast": [
-      "Mohanlal",
-      "Suresh Gopi",
-      "Shobana",
-      "Nedumudi Venu",
-      "Innocent"
+      "K. P. Sukumaran Nair",
+      "Leela Ammini",
+      "Jose Chirayath",
+      "Gauri Thrikkakara"
     ],
     "genres": [
-      "Horror",
+      "Comedy",
       "Mystery",
-      "Drama"
+      "Family"
     ],
-    "synopsis": "Nakulan, a young man raised in Calcutta, returns to Kerala with his wife Ganga and decides to stay in his family's ancestral mansion, a sprawling old house that relatives believe is haunted. Legend says that a dancer from Tamil Nadu was imprisoned there generations ago by a cruel landlord, and that her spirit still lingers behind a locked room. Ganga, a modern and curious woman, is fascinated by the stories and opens the forbidden room. Soon strange things begin to happen: objects break, people are hurt, anklets are heard at night and suspicion falls on a young cousin. The elders call in priests and exorcists, but Nakulan instead invites his old friend Sunny, an unconventional psychiatrist trained in America, who approaches the mystery with humour, science and sharp observation. Blending ghost story, psychological drama and comedy, the film is renowned for its lead actress's dance performance in the climax, and it was later remade in several other Indian languages.",
-    "source": "real"
+    "synopsis": "When old Kunjikrishnan Menon dies, his six quarrelling children gather at the family house near Ottapalam to auction its contents and divide the proceeds. Everyone has a plan for the money, and everyone suspects everyone else of hiding the best pieces. On the eve of the auction, the brass key to the locked storeroom goes missing, along with the family's only valuable heirloom, a gold waist chain that each sibling claims was promised to them. A retired school headmaster from the village, who fancies himself a detective, is brought in to find the culprit. His investigation uncovers forgotten debts, secret romances and a long-running feud with the neighbours, while the auctioneer grows more desperate by the hour. As tempers flare and the household staff take sides, the siblings are forced to remember the father they barely understood. The film is a lively ensemble comedy with a gentle mystery at its heart and a surprisingly moving ending.",
+    "source": "fictional"
   },
   {
     "title": "Ayyappanum Koshiyum",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 175,
     "release_date": "2020-02-07",
     "director": "Sachy",
     "cast": [
@@ -1634,7 +1636,7 @@
   {
     "title": "Jallikattu",
     "language": "Malayalam",
-    "certificate": "",
+    "certificate": "UA",
     "duration_minutes": 91,
     "release_date": "2019-10-04",
     "director": "Lijo Jose Pellissery",
@@ -1654,8 +1656,8 @@
   {
     "title": "Aadujeevitham",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 172,
     "release_date": "2024-03-28",
     "director": "Blessy",
     "cast": [
@@ -1674,8 +1676,8 @@
   {
     "title": "2018",
     "language": "Malayalam",
-    "certificate": "",
-    "duration_minutes": null,
+    "certificate": "UA",
+    "duration_minutes": 150,
     "release_date": "2023-05-05",
     "director": "Jude Anthany Joseph",
     "cast": [
