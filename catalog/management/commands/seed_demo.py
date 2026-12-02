@@ -202,3 +202,4 @@ class Command(BaseCommand):
                 self.stdout.write("Skipped movies:\n  " + "\n  ".join(skipped))
             else:
                 self.stdout.write("  (run with -v 2 to list skipped movies)")
+
